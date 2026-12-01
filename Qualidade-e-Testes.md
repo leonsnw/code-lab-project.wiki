@@ -48,6 +48,12 @@ Quality Gate aprovado, 0% de duplicação, 0 security hotspots, cobertura combin
 - **`sort()` sem comparação (S2871)**: textos ordenados pela ordem padrão, que é a desejada.
 
 
+## SonarQube Cloud (integrado ao GitHub)
+
+O repositório está importado no **SonarQube Cloud (SonarCloud)** com a **Análise Automática**: a cada push na `main` e a cada pull request o próprio serviço analisa o código e publica o resultado no GitHub como o check **"SonarCloud Code Analysis"**, visível ao lado dos jobs do pipeline. A análise cobre bugs, vulnerabilidades, hotspots de segurança, code smells e duplicação.
+
+Além disso, o mesmo projeto pode ser analisado localmente (SonarQube Community em Docker, `scripts/sonar-local.sh`), com a cobertura do Vitest importada. O job `sonar` do CI é a alternativa por pipeline com cobertura: só liga com `SONAR_ENABLED=true` e exige desligar a Análise Automática (os dois modos não convivem).
+
 ## Testes e cobertura
 
 - **Backend:** 629 testes (Vitest), **92,97%** de cobertura (meta da disciplina: 75%).
