@@ -1,3 +1,5 @@
+> **RFC oficial do projeto (PDF, 45 páginas):** [RFC_CodeLab_VersaoFinal.pdf](https://github.com/leonsnw/code-lab-project/blob/main/docs/rfc/RFC_CodeLab_VersaoFinal.pdf). Traz o problema, os requisitos, os casos de uso, os fluxos, o diagrama C4, a arquitetura e os protótipos. A tabela abaixo mostra como cada requisito do RFC foi implementado e testado.
+
 # Matriz de Rastreabilidade do RFC
 
 ## Escopo desta consolidacao

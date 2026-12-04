@@ -4,6 +4,7 @@ Plataforma de treino de programação com **juiz online** (estilo LeetCode): o e
 
 - **Aplicação em produção:** https://codelab-17928a.northcentralus.cloudapp.azure.com
 - **Repositório:** https://github.com/leonsnw/code-lab-project
+- **RFC do projeto (PDF):** https://github.com/leonsnw/code-lab-project/blob/main/docs/rfc/RFC_CodeLab_VersaoFinal.pdf
 
 ## Documentação
 
